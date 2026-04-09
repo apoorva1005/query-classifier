@@ -14,42 +14,26 @@ Mixed is detected when **ledger/purchase** words (`brought`, `bought`, `how much
 
 ## Usage
 
-```bash
 cd step3-query-classifier
-```
 
-**One-line query:**
-
-```bash
+One-line query:
 node cli.js "What is my total expense this month?"
-```
 
-**Interactive (prompt):**
-
-```bash
+Interactive:
 node cli.js
-```
 
-**Pipe text (e.g. Step 2 output later):**
-
-```bash
+Pipe:
 echo "What is GST on milk in India?" | node cli.js
-```
 
-**Help:**
-
-```bash
+Help:
 node cli.js --help
-```
 
 ## Output
 
-JSON on **stdout**: `queryType`, `normalizedQuery`, `keywords`, `scores`, `signals`.
+JSON on stdout: queryType, normalizedQuery, keywords, scores, signals.
 
 ## Code
 
-- `cli.js` — entry point
-- `server/classifier.js` — classification logic
-- `server/stopwords.js` — filler words removed from keywords
-
-No `npm install` required (no dependencies). Optional: `npm install` still works if you add deps later.
+- cli.js — entry point  
+- server/classifier.js — classification logic  
+- server/stopwords.js — filler words removed from keywords
